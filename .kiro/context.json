@@ -1,0 +1,13 @@
+{
+  "project_name": "Retro Snake AI",
+  "challenge_name": "Kiro Week 4: Retro Revival",
+  "description": "A classic arcade Snake game reimagined with a modern AI brain, featuring real-time pathfinding and autonomous play.",
+  "ai_features": [
+    "BFS-based Shortest Pathfinding",
+    "Real-time Directional Hint System",
+    "Autonomous 'Let AI Play' Mode",
+    "Dynamic Difficulty Adaptation"
+  ],
+  "complex_logic_explanation": "The AI uses a Breadth-First Search (BFS) to identify the shortest valid path to food. If a direct path is blocked by the snake's body, a secondary 'Survival Heuristic' picks moves that maximize future mobility and avoid traps.",
+  "kiro_usage_summary": "Kiro was utilized for architectural planning, algorithm optimization (BFS implementation), and rapid prototyping of the retro CRT visual effects."
+}

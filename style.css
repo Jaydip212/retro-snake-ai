@@ -1,0 +1,140 @@
+:root {
+    --bg-color: #0d0d0d;
+    --snake-color: #00ff41;
+    --food-color: #ff3131;
+    --text-color: #00ff41;
+    --border-color: #333;
+    --accent-color: #fff;
+    --font-main: 'Press Start 2P', cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.retro-theme {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    /* CRT Scanline Effect */
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    background-size: 100% 2px, 3px 100%;
+}
+
+.game-container {
+    text-align: center;
+    max-width: 500px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px #003b00;
+}
+
+.ai-tag {
+    color: var(--accent-color);
+    background: #444;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    vertical-align: middle;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 0.7rem;
+}
+
+.canvas-wrapper {
+    position: relative;
+    border: 4px solid var(--border-color);
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+    display: inline-block;
+}
+
+canvas {
+    display: block;
+    background-color: #000;
+}
+
+.hint-overlay {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+#hint-direction {
+    color: var(--snake-color);
+    font-weight: bold;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.hidden {
+    display: none;
+}
+
+#game-over h2 {
+    color: var(--food-color);
+    margin-bottom: 20px;
+}
+
+button {
+    background: transparent;
+    border: 2px solid var(--text-color);
+    color: var(--text-color);
+    font-family: var(--font-main);
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.7rem;
+}
+
+button:hover {
+    background: var(--text-color);
+    color: #000;
+}
+
+.btn-toggle {
+    margin-top: 20px;
+    padding: 15px;
+    width: 100%;
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+.btn-toggle.active {
+    background: var(--accent-color);
+    color: #000;
+}
+
+.instructions {
+    margin-top: 15px;
+    font-size: 0.5rem;
+    color: #666;
+    line-height: 1.5;
+}

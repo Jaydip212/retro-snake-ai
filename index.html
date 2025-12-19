@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Snake AI - Kiro Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body class="retro-theme">
+    <div class="game-container">
+        <header>
+            <h1>RETRO SNAKE <span class="ai-tag">AI</span></h1>
+            <div class="stats">
+                <div class="stat-box">SCORE: <span id="score">000</span></div>
+                <div class="stat-box">HIGH: <span id="high-score">000</span></div>
+                <div class="stat-box">SPEED: <span id="speed-val">1x</span></div>
+            </div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div id="ai-hint" class="hint-overlay">
+                AI Suggestion: <span id="hint-direction">-</span>
+            </div>
+            <div id="game-over" class="overlay hidden">
+                <h2>GAME OVER</h2>
+                <button id="restart-btn">RESTART</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <button id="ai-toggle" class="btn-toggle">LET AI PLAY: OFF</button>
+            </div>
+            <p class="instructions">Use ARROWS to move. Watch AI hints below!</p>
+        </div>
+    </div>
+
+    <script src="src/game.js"></script>
+    <script src="src/ai.js"></script>
+    <script src="src/ui.js"></script>
+</body>
+</html>

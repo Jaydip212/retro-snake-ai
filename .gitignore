@@ -1,0 +1,15 @@
+# IDE / Tools
+.vscode/
+.idea/
+*.swp
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any were added)
+node_modules/
+
+# IMPORTANT: Do NOT ignore .kiro folder
+! .kiro/
