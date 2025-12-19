@@ -26,7 +26,7 @@ This project aligns with the **"Retro Revival"** theme by taking the 80s arcade 
 
 ---
 ### Submission Links
-- **AWS Builder Center Blog**: [Read the Project Story Here](https://builder.aws.com/)
-- **Live Demo**: [GitHub Pages / Deployment Link]
+- **AWS Builder Center Blog**: https://builder.aws.com/content/373ebZbibwzBXPHNdOcsPUCXYoI/retro-revival-rebuilding-the-classic-snake-game-with-an-ai-twist-using-kiro
+- **Live Demo**: https://github.com/Jaydip212/retro-snake-ai.git
 
 *Created for Kiro Week 4 Challenge: Retro Revival.*
